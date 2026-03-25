@@ -1,0 +1,78 @@
+* {margin: 0; padding: 0; font-family:poppins ; box-sizing: border-box; font-weight: bold;}
+
+nav {background-color: rgb(255, 194, 108); display: flex;
+     justify-content: space-between; box-sizing: border-box; padding: 20px 5%; flex-wrap: wrap ; margin: 0;display: flex;}
+
+nav ul li a {text-decoration: none; color: rgb(0, 0, 0); font-family: monospace; font-weight: 700; font-size: large;}
+
+nav ul {gap: 25px; display: flex; padding-right: 30px; text-align: center; margin-top: 15px;}
+
+nav ul li {list-style: none; gap: 30px; }
+
+nav i {color: rgb(255, 106, 0); font-size: 35px; padding: 10px 10px 10px 10px;}
+
+nav ul li a:hover {border: 10px; background-color: rgba(255, 255, 255, 0.437);
+     border-radius: 10px; padding: 5px 5px 5px 5px;}
+
+/* sign in/up */
+.sign-up-in  {display: flex; justify-content: center; align-items: center;}
+.wrapper {background-color: rgba(0, 0, 0, 0.049);box-shadow: 0 0 10px rgba(0, 0, 0, .2);backdrop-filter: blur(20px);
+      width: 420px; border-radius: 10px; padding: 30px 40px; border: 2px rgba(44, 44, 44, 0.2) solid;display: none;} 
+
+.wrapper h1 {text-align: center;font-size: 40px;}
+
+.wrapper .input-box {width: 100%; height: 50px;margin: 30px 0; position: relative;}
+.wrapper.active{transition: height .2s ease;
+}
+.input-box input {width: 100%; height: 100%; background: transparent; border: none; outline: none; border: 2px rgba(44, 44, 44, 0.2) solid; border-radius: 40px;font-size: 16px; color: #101010; padding: 20px 45px 20px 20px;}
+
+.input-box input::placeholder {color: rgb(20, 20, 20);}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;transform: translateY(-50%);
+     font-size: 20px;}
+
+
+.wrapper .remember-forget {justify-content: space-between; display: flex; font-size: 14.5px; margin: -15px 0 15px;}
+
+.remember-forget label input {accent-color: rgb(20, 20, 20); margin: 3px;}
+
+.remember-forget a {color: #1a1a1a; text-decoration: none;}
+
+.remember-forget a:hover {text-decoration: underline;}
+
+.wrapper .btn {
+width: 100%;height: 45px;background: #fff; border: none;outline: none; border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, .1);  cursor: pointer;font-size: 16px; color: #333;font-weight: 600;
+}
+
+.wrapper .register-link {font-size: 14.5px;text-align: center;margin : 20px 0 15px}
+.register-link p a {font-weight: 600;color: #33aaff; text-decoration: none;} 
+.register-link p a:hover {text-decoration: underline;}
+body {background: linear-gradient(to bottom, #ffe5c2, #FFC77E)}
+
+
+
+
+@font-face {
+    font-family: poppins;
+    src: url(Poppins-Regular.ttf);
+}
+
+.wrapper.active {display: block;}
+
+footer {padding-top: 50px;font-family: arial; background-color: #1d1d1f;font-family: arial;font-weight: normal; justify-content: space-between; color: white; padding-right: 20px; padding-left: 20px;}
+#footer-content a {text-decoration: none; color: white;}
+#footer-content {align-content: center ; font-family: arial;font-weight: normal;}
+#footer-content i {color: rgb(255, 106, 0); font-size: 35px; padding: 10px 10px 10px 10px;}
+#footer-content ul{display: flex; flex-direction: row; justify-content: flex-end; flex-wrap: wrap; gap: 30px; flex-wrap: wrap;font-family: arial;font-weight: normal;}
+li {list-style: none;}
+footer hr {border-color: rgb(104, 104, 104); justify-content: center;}
+#footer-information {justify-content: space-between; display: flex; font-family: arial;font-weight: normal; align-items: center;}
+#footer-info3  {align-content: flex-end;}
+footer ul li a {font-family: arial;font-weight: normal;}
+#travelo-icon-footer {color: rgb(255, 106, 0); font-size: 35px; padding: 10px 10px 10px 10px;}
+footer p {font-family: arial;font-weight: normal;}
+footer i {color: rgb(255, 106, 0)}

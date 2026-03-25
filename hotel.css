@@ -1,0 +1,44 @@
+body {background-color: rgb(255, 230, 196); background: linear-gradient(to bottom, #ffe5c2, #FFC77E); margin: 0;}
+
+nav {background-color: rgb(255, 194, 108); display: flex;
+     justify-content: space-between; box-sizing: border-box; padding: 20px 5%; flex-wrap: wrap ;}
+
+nav ul li a {text-decoration: none; color: rgb(0, 0, 0); font-family: monospace; font-weight: 700; font-size: large;}
+
+nav ul {gap: 25px; display: flex; padding-right: 30px;}
+
+nav ul li {list-style: none; gap: 30px; }
+
+i {color: rgb(255, 106, 0); font-size: 35px; padding: 10px 10px 10px 10px;}
+
+nav ul li a:hover {border: 10px; background-color: rgba(128, 128, 128, 0.437);
+     border-radius: 10px; padding: 5px 5px 5px 5px;}
+
+     select {align-content: center;}
+
+#title {font-family: 'Gill Sans MT' ; font-weight: lighter; text-align: center; font-weight:bold;}
+form {border-radius: 5px; background-color: rgba(255, 255, 255, 0.366); border: 10px; margin: 50px;
+      margin-right: 100px; padding: 40px; text-align: center; }
+
+
+
+footer {padding-top: 50px;font-family: arial; background-color: #1d1d1f; justify-content: space-between; color: white; padding-right: 20px; padding-left: 20px;}
+#footer-content a {text-decoration: none; color: white;}
+#footer-content {align-content: center ;}
+#footer-content ul{display: flex; flex-direction: row; justify-content: flex-end; flex-wrap: wrap; gap: 30px; flex-wrap: wrap;}
+li {list-style: none;}
+footer hr {border-color: rgb(104, 104, 104); justify-content: center;}
+#footer-information {justify-content: space-between; display: flex;}
+#footer-info3  {align-content: flex-end;}
+
+button {    padding: 5px 5px 5px 5px;
+    background-color: rgb(255, 194, 81);
+    border-radius: 5px; margin-left: 10px;}
+
+    h2 {text-align: center; font-family: 'Gill Sans MT' ; font-weight: lighter; text-align: center; font-weight:bold;}
+
+    img {width: 260px; height: 200px; border-radius: 5px;}
+#hotels {justify-content: space-between; display: flex; border-radius: 5px;}
+.recommended {background-color: rgba(255, 255, 255, 0.549); border-radius: 5px; padding: 10px; padding-bottom: 80px; margin: 15px; border: 5px; border-style: double;border-color: rgba(13, 13, 13, 0.508);}
+.recommended h3,p {text-align: center;}
+.recommended img {margin-left: 20px; justify-content: center; display: flex;}

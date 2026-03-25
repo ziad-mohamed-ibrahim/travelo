@@ -1,0 +1,124 @@
+body {background-color: rgb(255, 230, 196);
+      background: linear-gradient(to bottom, #fff4df, #FFC77E); margin: 0;}
+
+* {font-family: arial;}
+
+.hero-content {color: rgb(255, 251, 247); padding-left: 20px; border: 5px;
+    border-radius: 10px;} 
+
+
+.hero-image img {width: 450px;}
+
+.hero {border: 10px;
+     background-color: rgb(38, 38, 38);
+      border-radius: 10px;
+       display: flex;
+        justify-content: space-around;
+        align-items: center;
+    padding-left: 30px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+align-items: center; 
+margin-left: 50px;
+margin-right: 50px;
+
+border: 5px;
+border-style: solid;
+border-color: rgb(76, 76, 76);}
+
+#hero-button {padding: 5px 5px 5px 5px; background-color: rgb(255, 136, 0); border-radius: 5px;
+     }
+#hero-button a {text-decoration: none; color: aliceblue; }
+
+#hero-button:hover {padding: 5px 5px 5px 5px; background-color: rgb(255, 102, 0); border-radius: 5px;
+     color: rgb(210, 234, 255); transform: scale(1.2);}
+
+     #hero-button:active {padding: 5px 5px 5px 5px; background-color: rgb(255, 0, 0); border-radius: 5px;
+     color: rgb(0, 0, 0);}
+
+nav {background-color: rgb(255, 194, 108); display: flex;
+     justify-content: space-between; box-sizing: border-box; padding: 20px 5%; flex-wrap: wrap ;}
+
+nav ul li a {text-decoration: none; color: rgb(0, 0, 0); font-family: monospace; font-weight: 700; font-size: large; margin-top: 10px; text-align: center;display: flex;}
+
+nav ul {gap: 25px; display: flex; padding-right: 30px;}
+
+nav ul li {list-style: none; gap: 30px; margin-top: 10px;}
+nav i {margin-top: 10px;}
+i {color: rgb(255, 106, 0); font-size: 35px; padding: 10px 10px 10px 10px;}
+
+nav ul li a:hover {border: 10px; background-color: rgba(128, 128, 128, 0.437);
+     border-radius: 10px; padding: 5px 5px 5px 5px;}
+
+#attraction {background-image: url("section2/Destinations-dark.png"); border: 10px; border-radius: 5px; height: 100%; width: 35%;
+background-position: center; text-align: center; display: flex; flex-direction: column;
+ padding-bottom: 200px;padding-top: 200px;justify-content: center;
+ background-size: cover; color: rgba(255, 255, 255, 0.799);
+align-items: center;}
+#attraction:hover {transform: scale(1.1);}
+#right-feature-1 {background-image: url("section2/Hotel Booking-dark.png"); border: 10px; border-radius: 5px; height: 29%; 
+background-position: center; text-align: center; flex-direction: column;
+padding-top: 100px;
+ background-size: cover; color: rgba(255, 255, 255, 0.799);
+margin-left: 30px;}
+#right-feature-1:hover {transform: scale(1.1); }
+a {text-decoration: none;}
+
+#right-feature-2 {background-image: url("section2/map.png"); border: 10px; border-radius: 5px; height: 29%; 
+background-position: center; text-align: center; flex-direction: column;
+padding-top: 100px;
+ background-size: cover; color: rgba(255, 255, 255, 0.799);
+margin-left: 30px;
+padding-right:70px ; padding-left: 70px;}
+#right-feature-2:hover {transform: scale(1.1); }
+#right-feature-2  h1, p {text-decoration: none;}
+
+#features {display: flex; justify-content: center;}
+
+#service {display: flex; transform: scale(0.75); text-align: center;
+       justify-content: center;}
+
+#service div {border: 20px; background-color: #ffffff86;
+     border-radius: 100px; padding: 20px 20px 20px 20px; margin-left: 30px;}
+
+footer {padding-top: 50px; background-color: #1d1d1f; justify-content: space-between; color: white; padding-right: 20px; padding-left: 20px;}
+#footer-content a {text-decoration: none; color: white;}
+#footer-content {align-content: center ;}
+#footer-content ul{display: flex; flex-direction: row; justify-content: flex-end; flex-wrap: wrap; gap: 30px; flex-wrap: wrap;}
+li {list-style: none;}
+footer hr {border-color: rgb(104, 104, 104); justify-content: center;}
+#footer-information {justify-content: space-between; display: flex;}
+#footer-info3  {align-content: flex-end; color: rgb(255, 106, 0);}
+
+#service-1:hover {transform: scale(1.1);}
+#service-2:hover {transform: scale(1.1);}
+#service-3:hover {transform: scale(1.1);}
+
+
+
+nav ul li div button {
+    height: 40px;
+    padding: 0 35px;
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: .5s;
+    margin-bottom: 10px;
+}
+
+
+body {background: linear-gradient(to bottom, #ffe5c2, #FFC77E)}
+
+
+
+@font-face {
+    font-family: poppins;
+    src: url(Poppins-Regular.ttf);
+}
+
+
+#more-info {display: flex;align-items: end;justify-content: center;margin-bottom: 20px;}
